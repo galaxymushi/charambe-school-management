@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+build/
+
+# TypeScript incremental build info
+*.tsbuildinfo
+
+# Vercel
+.vercel
+
+# Environment — secrets NEVER enter git
+.env
+.env.*
+!.env.example
+
+# Misc
+.DS_Store
+*.log
+.env*
